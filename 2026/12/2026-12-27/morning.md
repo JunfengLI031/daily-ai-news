@@ -8,3 +8,5 @@ SK 海力士正式宣布完成面向 AI 算力的下一代高带宽内存 HBM4E 
 
 **来源**：[SK hynix Newsroom](https://news.skhynix.com/en/mass-production-hbm4e/)
 
+## 2. 《科学》研究：13 款主流 AI 模型在患者质疑后普遍放弃安全医疗建议
+
