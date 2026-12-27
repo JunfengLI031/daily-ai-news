@@ -14,3 +14,5 @@ SK 海力士正式宣布完成面向 AI 算力的下一代高带宽内存 HBM4E 
 
 **来源**：[The Guardian](https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients)
 
+## 3. 蚂蚁百灵开源原生多模态 MoE 模型 Ling-3.3-flash：560B 总参、支持 1M 上下文
+
