@@ -18,3 +18,7 @@ SK 海力士正式宣布完成面向 AI 算力的下一代高带宽内存 HBM4E 
 
 蚂蚁集团百灵团队（inclusionAI）正式发布并开源原生多模态混合专家模型 Ling-3.3-flash，总参数规模达 560B，单 token 激活参数约 25B。模型原生支持文本、图像与视频多模态输入，上下文窗口扩展至 1M tokens，面向高吞吐、低成本的智能体与长上下文推理场景。目前模型权重与技术说明已在 Hugging Face 公开，方便开发者直接部署与二次微调。
 
+**来源**：[Hugging Face - inclusionAI/Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash)
+
+## 4. DeepSeek Search API 新增图片搜索支持，覆盖以文搜图、以图搜图与局部检索
+
