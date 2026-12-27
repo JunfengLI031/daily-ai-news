@@ -6,3 +6,5 @@
 
 SK 海力士正式宣布完成面向 AI 算力的下一代高带宽内存 HBM4E 研发并启动早期量产，首批投产产品为 8 层堆叠 32GB 版本。该芯片采用第六代 10nm 级（1c）32Gb DRAM 裸片、12nm 基础裸片与 Advanced MR-MUF 封装工艺，单引脚数据传输速率超过 16Gbps，能效较上一代提升逾 20%。SK 海力士表示，提前量产有助于尽早向客户交付量产级样品以推进验证，进一步巩固其在 AI 内存市场的领先优势。
 
+**来源**：[SK hynix Newsroom](https://news.skhynix.com/en/mass-production-hbm4e/)
+
