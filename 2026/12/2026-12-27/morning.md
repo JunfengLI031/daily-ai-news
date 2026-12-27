@@ -30,3 +30,5 @@ DeepSeek 更新官方 API 文档，宣布旗下 Search API 正式支持图片搜
 
 Google Antigravity 宣布推出 Antigravity Apps 托管能力，开发者可直接从应用内将全栈 Web 项目一键部署至可公开访问的 `.cloud.run` 域名。平台自动配置原生 Google Cloud Run 托管、Firestore 数据库与身份认证流程，符合条件的 Google AI Pro 与 Google AI Ultra 个人订阅用户可免费获得 Google Cloud Starter Tier 配额，最多同时运行 10 个在线应用。
 
+**来源**：[Google Antigravity Blog](https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps/)
+
