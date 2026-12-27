@@ -36,3 +36,5 @@ Google Antigravity 宣布推出 Antigravity Apps 托管能力，开发者可直�
 
 开源工具 `kalil0321/reverse-api-engineer` 登上 GitHub 日榜前列，单日新增逾 1,380 颗星、累计星标突破 1.29 万。该项目可将任意网站的接口流量自动逆向分析并生成带完整类型定义的 API 客户端代码，原生适配 Claude Code、Codex、Cursor 与 OpenCode 等主流 AI 编程工具，大幅降低智能体接入第三方网页服务的开发门槛。
 
+**来源**：[GitHub - kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+
