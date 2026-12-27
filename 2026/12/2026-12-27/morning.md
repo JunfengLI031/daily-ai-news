@@ -24,3 +24,5 @@ SK 海力士正式宣布完成面向 AI 算力的下一代高带宽内存 HBM4E 
 
 DeepSeek 更新官方 API 文档，宣布旗下 Search API 正式支持图片搜索能力，由 DeepSeek 自研搜索引擎提供底层驱动。开发者可通过 `text_to_image`（以文搜图）与 `image_to_image`（以图搜图）两种模式发起请求，支持附加文本描述辅助检索或仅针对图片指定区域进行搜索，返回结果同时包含图文信息，且图片搜索与文本搜索采用一致的计费标准。
 
+**来源**：[DeepSeek API Docs](https://api-docs.deepseek.com/zh-cn/guides/search/)
+
