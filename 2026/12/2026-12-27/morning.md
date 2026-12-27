@@ -26,3 +26,5 @@ DeepSeek 更新官方 API 文档，宣布旗下 Search API 正式支持图片搜
 
 **来源**：[DeepSeek API Docs](https://api-docs.deepseek.com/zh-cn/guides/search/)
 
+## 5. Google Antigravity 支持一键部署全栈 Web 应用至 Google Cloud
+
