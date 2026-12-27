@@ -32,3 +32,5 @@ Google Antigravity 宣布推出 Antigravity Apps 托管能力，开发者可直�
 
 **来源**：[Google Antigravity Blog](https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps/)
 
+## 6. GitHub Trending AI 焦点：`kalil0321/reverse-api-engineer` 单日飙升逾 1,300 星
+
