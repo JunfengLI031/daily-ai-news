@@ -30,3 +30,5 @@ Mistral AI 通知客户，其云基础设施遭遇未授权访问事件，身份
 
 索尼近日向玩家发送邮件通知新版 PlayStation 隐私政策，该政策整合为全球统一文本并已于 2026 年 9 月 29 日生效，新增条款明确公司可使用玩家个人信息开发与训练 AI 及机器学习模型。尽管政策页面列出了多项隐私偏好设置，但并未提供针对 AI 训练的单独退出选项，索尼亦未说明具体涉及哪些数据类型或是否已正式启动训练。
 
+**来源**：[TechSpot](https://www.techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data.html)
+
