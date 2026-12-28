@@ -8,3 +8,5 @@ Google DeepMind 更新《生成式 AI 禁用政策》，明确禁止使用模型
 
 **来源**：[Google DeepMind](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
 
+## 2. 黑客借 AI 工具入侵 50 余家中国第三方支付机构结算账户，个别企业损失数百万元
+
