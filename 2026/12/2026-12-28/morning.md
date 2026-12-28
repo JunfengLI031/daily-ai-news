@@ -24,3 +24,5 @@ Mistral AI 通知客户，其云基础设施遭遇未授权访问事件，身份
 
 继提出弱形式证明不久后，OpenAI 在公开数学仓库中上传 8 篇共计 2,478 页的新手稿及配套 Lean 形式化声明，宣称其内部模型已证明千禧年难题之一的 Birch and Swinnerton-Dyer（BSD）猜想强形式，覆盖数域上的全部阿贝尔簇。目前该成果尚未经过外部数学界独立核验与学术期刊同行评审，克雷数学研究所官网仍将 BSD 猜想列为未解问题。
 
+**来源**：[TechMeasured](https://techmeasured.com/science/openai-claims-full-birch-swinnerton-dyer-conjecture-2478-pages-what-is-checked)
+
