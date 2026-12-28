@@ -26,3 +26,5 @@ Mistral AI 通知客户，其云基础设施遭遇未授权访问事件，身份
 
 **来源**：[TechMeasured](https://techmeasured.com/science/openai-claims-full-birch-swinnerton-dyer-conjecture-2478-pages-what-is-checked)
 
+## 5. 索尼更新 PlayStation 全球统一隐私政策，纳入玩家数据用于 AI 模型训练
+
