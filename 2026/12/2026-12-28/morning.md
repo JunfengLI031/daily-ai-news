@@ -14,3 +14,5 @@ Google DeepMind 更新《生成式 AI 禁用政策》，明确禁止使用模型
 
 **来源**：[SiliconANGLE](https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/)
 
+## 3. Mistral AI 披露安全事件：未授权第三方入侵部分 Vibe 云端编码沙盒
+
