@@ -18,3 +18,7 @@ Google DeepMind 更新《生成式 AI 禁用政策》，明确禁止使用模型
 
 Mistral AI 通知客户，其云基础设施遭遇未授权访问事件，身份不明的第三方入侵了数量有限的 Vibe 编码沙盒环境。受影响沙盒创建于 2026 年 11 月 3 日至 4 日，且仅限攻击发生时处于活跃状态的实例，可能涉及项目源码、上传文件、会话历史以及 API 密钥等敏感凭据。Mistral AI 建议受影响用户立即撤销并轮换曾存放在相关沙盒中的所有密钥与登录凭据，并排查账号异常活动。
 
+**来源**：[Reuters](https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/)
+
+## 4. OpenAI 发布 8 篇手稿与 Lean 形式化代码，宣称 AI 证明 BSD 猜想强形式
+
