@@ -32,3 +32,5 @@ Mistral AI 通知客户，其云基础设施遭遇未授权访问事件，身份
 
 **来源**：[TechSpot](https://www.techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data.html)
 
+## 6. 微软 CEO 纳德拉发长文借文艺复兴反思 AI 时代，强调以真实结果衡量进步
+
