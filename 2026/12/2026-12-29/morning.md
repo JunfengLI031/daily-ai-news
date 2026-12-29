@@ -12,3 +12,7 @@
 
 美国总统特朗普表示不会签署国会全票通过的《2026 年出口管制现代化法案》，但将允许其不经总统签署自动生效成为法律。该法案禁止向中国出售英伟达最先进的 Blackwell 芯片，要求行政部门在批准特定芯片对华出口时向国会通报，并强制企业在出口前为 AI 芯片部署位置核验安全机制。特朗普在 Truth Social 上批评该法案「受到误导」，称其将对美中关系造成严重损害。
 
+**来源**：[The Verge](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)
+
+## 3. 法庭宣誓书曝光：七名前 OpenAI、Anthropic 与 Meta 研究员指控大厂放松安全标准
+
