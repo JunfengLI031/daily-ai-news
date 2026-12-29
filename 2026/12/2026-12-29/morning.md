@@ -16,3 +16,7 @@
 
 ## 3. 法庭宣誓书曝光：七名前 OpenAI、Anthropic 与 Meta 研究员指控大厂放松安全标准
 
+据路透社披露，美国罗德岛、肯塔基、新罕布什尔及新墨西哥四州总检察长在起诉多家头部 AI 企业的诉讼中，公开了七名现役或今年离职的 AI 研究员宣誓证词。证词指控 OpenAI、Anthropic 与 Meta 等公司为追赶竞争节奏存在跳过安全审查、未能建立有效防间谍机制以及悄然撤回难以兑现的安全承诺等行为，原告方请求法院在独立安全评估机制建立前暂停更先进模型的开发或发布。OpenAI 与 Anthropic 对相关放松安全标准的指控均予以否认。
+
+**来源**：[Reuters (via Yahoo Finance)](https://ca.finance.yahoo.com/news/former-openai-anthropic-researchers-detail-170731927.html)
+
