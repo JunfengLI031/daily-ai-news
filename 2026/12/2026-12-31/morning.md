@@ -8,3 +8,5 @@
 
 **来源**：[NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)
 
+## 2. 甲骨文拟向博通借款至多 157 亿美元，用于采购 OpenAI 定制 AI 芯片 Jalapeño
+
