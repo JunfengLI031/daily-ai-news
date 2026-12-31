@@ -14,3 +14,5 @@
 
 **来源**：[SiliconANGLE](https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/)
 
+## 3. OpenAI 硬件副总裁称不排除自建晶圆厂，AI 模型正深度参与芯片与数据中心优化
+
