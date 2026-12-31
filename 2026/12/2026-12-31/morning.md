@@ -12,3 +12,5 @@
 
 据监管文件及 The Information 报道，甲骨文（Oracle）已安排向博通（Broadcom）借款至多 157 亿美元，提款期限延至 2029 年 3 月，用于采购数据中心硬件设备。知情人士称，这笔融资将用于采购 OpenAI 与博通联合设计的定制 AI 推理芯片 Jalapeño，随后由甲骨文持有并将算力回租给 OpenAI 用于内部工作负载。博通在此交易中同时扮演定制芯片合作供应商与资金提供方双重角色，凸显超大规模 AI 基础设施建设中供应链金融模式的深化。
 
+**来源**：[SiliconANGLE](https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/)
+
