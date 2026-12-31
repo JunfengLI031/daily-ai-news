@@ -18,3 +18,7 @@
 
 OpenAI 硬件副总裁 Richard Ho 在接受 Semafor 采访时表示，面对训练与推理端持续攀升的算力需求，OpenAI 并不排除未来自建芯片晶圆厂、走向完全垂直整合的可能。他透露，OpenAI 现有 AI 模型已开始辅助优化定制芯片、机架网络与散热系统设计，并协助排查连接器、机架螺丝和激光器等供应链环节问题。此外，OpenAI 计划于 2028 年在俄亥俄州启用一座规划 IT 算力规模达 8 吉瓦的数据中心，用于部署其 Jalapeño 加速器，同时对与英伟达、谷歌及 AMD 的硬件合作保持开放。
 
+**来源**：[Semafor](https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical)
+
+## 4. Meta 首席 AI 官汪滔闭门言论录音曝光并公开致歉
+
