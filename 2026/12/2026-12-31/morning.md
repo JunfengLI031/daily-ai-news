@@ -32,3 +32,5 @@ OpenAI 硬件副总裁 Richard Ho 在接受 Semafor 采访时表示，面对训�
 
 **来源**：[Business Insider](https://www.businessinsider.com/microsoft-ai-chief-mustafa-suleyman-ai-predictions-2027-2026-12)
 
+## 6. 阿里通义千问发布 Qwen-Image-3.5，支持百轮连续编辑与原生 RGBA 透明输出
+
