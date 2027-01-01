@@ -8,3 +8,5 @@
 
 **来源**：[SiliconANGLE](https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/)
 
+## 2. River AI 开源 2.66 万亿参数基础模型 River-1-Base，4 人团队耗时 60 天训练完成
+
