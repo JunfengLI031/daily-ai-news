@@ -20,3 +20,5 @@ Anthropic 联合创始人兼首席执行官 Dario Amodei 在 X 平台发文宣�
 
 **来源**：[TNW](https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027)
 
+## 4. SpaceX 被曝秘密使用 Claude 训练 Grok，马斯克否认断供并称特斯拉已签长期协议
+
