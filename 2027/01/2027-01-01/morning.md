@@ -22,3 +22,5 @@ Anthropic 联合创始人兼首席执行官 Dario Amodei 在 X 平台发文宣�
 
 ## 4. SpaceX 被曝秘密使用 Claude 训练 Grok，马斯克否认断供并称特斯拉已签长期协议
 
+《纽约时报》援引十余名现任及前任 SpaceX 员工消息报道，SpaceX 工程师过去一年多来秘密利用 Anthropic 的 Claude 模型优化旗下聊天机器人 Grok，并在 Anthropic 上月提出异议后切断了相关工程师的访问权限。马斯克随后在 X 平台反驳该报道，称是自己因数据争议主动暂停了 Claude 访问，且用于训练的 Claude 回复数量「微乎其微」。马斯克未否认曾使用 Claude 回答，同时透露特斯拉已于上周与 Anthropic 签署长期合作协议。
+
