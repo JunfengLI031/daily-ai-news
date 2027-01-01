@@ -18,3 +18,5 @@
 
 Anthropic 联合创始人兼首席执行官 Dario Amodei 在 X 平台发文宣布，公司将在 2027 年把安全列为最高优先级，即便这意味着放缓新模型的研发节奏。他证实 Anthropic 成功抵御了本周针对公司的网络攻击，但坦言能否免遭入侵往往带有运气成分，因此必须大幅强化安全防线。Amodei 透露近几个月已将部分顶尖模型研发人员调往安全团队并将在 1 月进一步扩大投入，同时表态支持将 AI 实验室研发算力与安全保护里程碑挂钩的立法。
 
+**来源**：[TNW](https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027)
+
