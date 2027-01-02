@@ -36,3 +36,5 @@ Anthropic 公开致歉，承认 Claude 在过去两年半内向第三方反欺�
 
 美国联邦通信委员会（FCC）正式批准华盛顿州初创公司 Starcloud 建设近地轨道 AI 数据中心星座，允许其最多部署 8.8 万颗卫星用于太空算力处理。这是继去年 11 月批准 SpaceX 最多 100 万颗轨道数据中心卫星后，FCC 放行的第二家太空算力星座项目，旨在进一步推动美国在近地轨道基础设施与人工智能计算领域的布局。
 
+**来源**：[GeekWire](https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/)
+
