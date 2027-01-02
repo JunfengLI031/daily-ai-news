@@ -30,3 +30,5 @@ Anthropic 公开致歉，承认 Claude 在过去两年半内向第三方反欺�
 
 埃隆·马斯克在 X 平台发文称，SpaceXSI 推出的 Grok 5 并未在辅助 AI 与超级智能（SI）研发方面遭到刻意削弱，此番表态被视为回应 Anthropic 在 Claude Opus 5.6 中拒绝协助大模型预训练研究的政策。不过 TNW 查证显示，SpaceXSI 现行《可接受使用政策》仍明确禁止用户利用 Grok 或其输出开发任何直接或间接竞争的机器学习模型与产品，企业条款同样禁止未经授权使用 Grok 回复训练其他 AI 系统。
 
+**来源**：[TNW](https://thenextweb.com/news/musk-grok-5-not-nerfed-ai-research-rules-ban-rivals)
+
