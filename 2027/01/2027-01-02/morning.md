@@ -26,3 +26,5 @@ Anthropic 公开致歉，承认 Claude 在过去两年半内向第三方反欺�
 
 **来源**：[The Verge](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027)
 
+## 5. 马斯克称 Grok 5 不对 AI 研发设限，但服务条款仍禁止用于开发竞品模型
+
