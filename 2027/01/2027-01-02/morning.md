@@ -10,3 +10,5 @@ Arcee AI 正式发布第二代预训练开源权重基础模型 Neo-Flash-Base �
 
 ## 2. Anthropic 就长期向反欺诈商 Sift 共享用户对话标题致歉，承诺全面审计供应商
 
+Anthropic 公开致歉，承认 Claude 在过去两年半内向第三方反欺诈服务商 Sift 发送了用户的私密对话标题、聊天链接及设备指纹等信息。此前，独立研究人员在检查 Claude Desktop 本地缓存后披露了该追踪脚本的存在，而几天前 Anthropic 刚因移除隐藏设备扫描模块「Umber Finch」引发隐私争议。Anthropic 首席技术官兼工程负责人 Rahul Patil 承认公司在近期隐私事件上对外沟通过慢，并承诺审计所有供应商关系与自身数据收集实践。
+
