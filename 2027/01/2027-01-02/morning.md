@@ -6,3 +6,5 @@
 
 Arcee AI 正式发布第二代预训练开源权重基础模型 Neo-Flash-Base 与 Neo-Lite-Base。其中 Neo-Lite-Base 总参数量为 206B、单 token 激活 4.07B，使用高达 65 万亿 token 完成训练，是目前公开报道中训练 token 规模最大的开源权重语言模型；Neo-Flash-Base 则引入循环 Transformer 架构，总参数量 426B、单次通过激活 7.04B，通过将中间 24 层循环三次把有效深度提升至 96 层，在约 19 天内以 18 万亿 token 完成训练并在数学、推理与编程能力上实现显著提升。
 
+**来源**：[Arcee AI](https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base)
+
