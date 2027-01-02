@@ -32,3 +32,5 @@ Anthropic 公开致歉，承认 Claude 在过去两年半内向第三方反欺�
 
 **来源**：[TNW](https://thenextweb.com/news/musk-grok-5-not-nerfed-ai-research-rules-ban-rivals)
 
+## 6. FCC 批准 Starcloud 轨道 AI 数据中心许可，最高可部署 8.8 万颗卫星
+
