@@ -8,3 +8,5 @@ Arcee AI 正式发布第二代预训练开源权重基础模型 Neo-Flash-Base �
 
 **来源**：[Arcee AI](https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base)
 
+## 2. Anthropic 就长期向反欺诈商 Sift 共享用户对话标题致歉，承诺全面审计供应商
+
