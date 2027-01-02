@@ -14,3 +14,5 @@ Anthropic 公开致歉，承认 Claude 在过去两年半内向第三方反欺�
 
 **来源**：[Gizmodo](https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371)
 
+## 3. 即将出任美国众议院议长的杰弗里斯呼吁暂停先进 AI 模型研发
+
